@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1776438003780" clover="3.2.0">
-  <project timestamp="1776438003780" name="All files">
+<coverage generated="1776439158767" clover="3.2.0">
+  <project timestamp="1776439158768" name="All files">
     <metrics statements="51" coveredstatements="51" conditionals="24" coveredconditionals="21" methods="18" coveredmethods="18" elements="93" coveredelements="90" complexity="0" loc="51" ncloc="51" packages="1" files="1" classes="1"/>
     <file name="taskService.js" path="C:\Users\ksuma\Downloads\Take-Home-Assignment-The-Untested-API-main\Take-Home-Assignment-The-Untested-API-main\task-api\src\services\taskService.js">
       <metrics statements="51" coveredstatements="51" conditionals="24" coveredconditionals="21" methods="18" coveredmethods="18"/>
